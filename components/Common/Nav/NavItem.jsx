@@ -6,7 +6,7 @@ import React from 'react'
 const NavItem = ({ NavIcon, NavText, NavRoute, setIsOpen }) => {
     const router = useRouter();
     const isActive = router.pathname === `${NavRoute}`;
-    const className = isActive ? "rounded-xl !text-ElectricBlue bg-MidNightBlack/60 border border-DarkGray/60 font-semibold" : '';
+    const className = isActive ? "rounded-xl !text-Emerald bg-MidNightBlack/60 border border-DarkGray/60 font-semibold" : '';
 
     return (
         <Link

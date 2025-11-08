@@ -1,57 +1,53 @@
-export const NAME = 'Dishant Thakur';
+export const NAME = 'Komal Sharma';
 
-// export const DESIGNATION = `Laravel Developer | Wordpress Developer | React/Next Js Developer`;
+// export const DESIGNATION = `Front-End Developer | Web & Automation Developer | React/Next.js Developer`;
 
 export const DETAILS = {
   Residence: 'India',
-  City: 'Mohali',
+  City: 'Himachal Pradesh',
   Age: '24',
 };
 
 export const SKILLS = [
   {
-    title: 'Laravel Developer',
+    title: 'React/Next.js Developer',
     level: '90%',
   },
   {
-    title: 'React/Next Js Developer',
-    level: '70%',
+    title: 'Front-End Developer',
+    level: '95%',
   },
-  // {
-  //   title: 'Desktop Application Developer',
-  //   level: '75%',
-  // },
   {
-    title: 'Wordpress Developer',
-    level: '90%',
+    title: 'Automation Specialist',
+    level: '85%',
   },
 ];
 
 export const TECH_STACK = [
-  'PHP',
-  'Laravel',
   'JavaScript',
   'ReactJS',
   'NextJS',
-  'NodeJS',
-  'Redux',
+  'HTML',
   'CSS',
-  'REST API',
-  'MySQL',
+  'Bootstrap',
+  'TailwindCSS',
+  'SASS',
   'Git',
-  'GitHub',
-  'Jira',
-  'Figma',
-  'AWS Server',
+  'CLI',
+  'n8n',
+  'Zapier',
+  'Airtable',
+  'REST API',
+  'GraphQL',
 ];
 
 export const CONTACTS = {
-  EMAIL: 'dishantthakur8282@gmail.com',
-  PHONE: '+91 86289 24100 | +91 85447 31330',
+  EMAIL: 'komalbadyal10@gmail.com',
+  PHONE: '+91 8629039096',
 };
 export const SOCIAL_LINKS = {
-  GITHUB: 'https://github.com/osamajavaid',
-  LINKEDIN: 'https://www.linkedin.com/in/iosamajavaid/',
-  TWITTER: 'https://twitter.com/iosamajavaid',
-  FACEBOOK: 'https://www.facebook.com/iosamajavaid',
+  GITHUB: 'https://github.com/komal-108',
+  LINKEDIN: 'https://www.linkedin.com/in/komal-sharma-3b8b97268/',
+  TWITTER: '',
+  FACEBOOK: '',
 };

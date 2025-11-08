@@ -1,2 +1,2 @@
-# my-portfolio
-My personal portfolio website
+# Komal Portfolio
+Komal Sharma's personal portfolio website - Front-End Developer & Automation Specialist

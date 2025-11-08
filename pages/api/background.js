@@ -3,31 +3,24 @@ const background = [
         eduCards: [
             {
                 id: 0,
-                title: 'Lovely Professional University',
-                degree: 'MBA IT',
-                detail: "Master's degree in Information Technology from LPU.",
-                year: '2022-2024'
+                title: 'Central University of Himachal Pradesh',
+                degree: 'Master of Computer Applications (MCA)',
+                detail: "Master's degree in Computer Applications with CGP of 7.90.",
+                year: '2020-2023'
             },
             {
                 id: 1,
-                title: 'Chandigarh University',
-                degree: 'B.E. CSE',
-                detail: "Bachelor's degree in Computer Science and Engineering from CU.",
-                year: '2018-2022'
+                title: 'NSCBM Govt College Hamirpur',
+                degree: 'Bachelor of Physics',
+                detail: "Bachelor's degree in Physics with CGP of 7.49.",
+                year: '2017-2020'
             },
             {
                 id: 2,
-                title: 'Blue Star Public Senior Secondary School',
-                degree: 'Non-Medical',
-                detail: "Senior Secondary (12th) from BSP Senior Secondary School.",
-                year: '2017-2018'
-            },
-            {
-                id: 3,
-                title: 'Blue Star Public Senior Secondary School',
-                degree: 'Matriculation',
-                detail: "Secondary (10th) from BSP Senior Secondary School.",
-                year: '2015-2016'
+                title: 'C-DAC',
+                degree: 'Diploma in Multilingual Computer Applications',
+                detail: "Diploma in Multilingual Computer Applications with 75%.",
+                year: '2016-2017'
             }
         ]
                
@@ -37,20 +30,20 @@ const background = [
             {
                 id: 1,
                 title: 'Hash Software',
-                role: 'Full-Stack Developer',
+                role: 'React Developer',
                 url: 'https://www.hashsoftware.com/',
-                desc: 'As a Full-Stack Developer, I build robust and scalable web applications using PHP, Laravel, WordPress, and Node.js on the backend, and React and Next.js on the frontend. I focus on creating efficient, maintainable, and high-performance solutions.',
-                year: '20/03/2023 - Present',
-                location: 'Mohali'
-            },                       
+                desc: 'As a React Developer, I build scalable, responsive web applications using React and Next.js. I design and implement modern UI/UX solutions, integrate REST APIs, and create reusable components to deliver high-quality frontend applications.',
+                year: '28 July 2024 - Present',
+                location: 'Remote'
+            },
             {
                 id: 2,
-                title: 'Solitaire Infosystems Pvt. Ltd.',
-                role: 'PHP Developer',
-                url: 'https://solitaireinfosystems.com/',
-                desc: "As a PHP developer, I gained hands-on experience in building web applications, performing CRUD operations, and integrating Firebase services.",
-                year: '04/04/2022 - 28/02/2023',
-                location: 'Mohali'
+                title: 'Unmetered Technology LLP',
+                role: 'Frontend Developer',
+                url: '',
+                desc: 'As a Frontend Developer, I build scalable, responsive web applications using React and Next.js. I design and implement automation workflows to reduce manual effort and integrate multiple APIs (REST/GraphQL) into client projects.',
+                year: 'July 2023 - July 2024',
+                location: 'Remote'
             }
         ]
         

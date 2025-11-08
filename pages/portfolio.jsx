@@ -26,18 +26,18 @@ const Projects = () => {
     }, [data])
     return (
         <BannerLayout>
-            <div className="px-4 sm:px-8 pt-10 pb-6">
+            <div className="px-4 sm:px-8 py-6">
                 {/* Hero Section (matching Experience page) */}
                 <div className="relative overflow-hidden">
-                    <div className="absolute inset-0 bg-gradient-to-br from-Green/5 via-ElectricBlue/5 to-NeonPurple/5 rounded-3xl"></div>
+                    <div className="absolute inset-0 bg-gradient-to-br from-Teal/5 via-Emerald/5 to-Teal/5 rounded-3xl"></div>
                     <div className="relative card_stylings p-8 md:p-12 mb-12">
                         <div className="flex items-center gap-4 mb-6">
-                            <div className="w-12 h-12 bg-gradient-to-br from-Green to-ElectricBlue rounded-xl flex items-center justify-center">
+                            <div className="w-12 h-12 bg-gradient-to-br from-Teal to-Emerald rounded-xl flex items-center justify-center">
                                 <MdWork className="w-6 h-6 text-white" />
                             </div>
                             <div>
                                 <h1 className="text-Snow text-3xl md:text-4xl font-bold font-circular-bold">Projects</h1>
-                                <div className="w-16 h-1 bg-gradient-to-r from-Green to-ElectricBlue rounded-full mt-2"></div>
+                                <div className="w-16 h-1 bg-gradient-to-r from-Teal to-Emerald rounded-full mt-2"></div>
                             </div>
                         </div>
                         <p className="text-LightGray text-base md:text-lg leading-relaxed max-w-4xl font-circular-normal">
@@ -46,15 +46,15 @@ const Projects = () => {
                         {/* Stats inside hero */}
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
                             <div className="stat group hover:shadow-lg transition-all duration-300">
-                                <div className="text-2xl font-bold text-Green mb-1">{counts.laravel}+</div>
+                                <div className="text-2xl font-bold text-Teal mb-1">{counts.laravel}+</div>
                                 <div className="text-SilverGray text-sm font-medium">Laravel Projects</div>
                             </div>
                             <div className="stat group hover:shadow-lg transition-all duration-300">
-                                <div className="text-2xl font-bold text-ElectricBlue mb-1">{counts.reactNext}+</div>
+                                <div className="text-2xl font-bold text-Emerald mb-1">{counts.reactNext}+</div>
                                 <div className="text-SilverGray text-sm font-medium">React/Next.js Projects</div>
                             </div>
                             <div className="stat group hover:shadow-lg transition-all duration-300">
-                                <div className="text-2xl font-bold text-NeonPurple mb-1">{counts.node}+</div>
+                                <div className="text-2xl font-bold text-Teal mb-1">{counts.node}+</div>
                                 <div className="text-SilverGray text-sm font-medium">Node.js Projects</div>
                             </div>
                         </div>

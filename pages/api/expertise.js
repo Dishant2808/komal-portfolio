@@ -1,53 +1,43 @@
 const expertise = [
     {
         id: 0,
-        title: 'Laravel Development',
-        desc: 'Building secure, scalable backends with Laravel: REST APIs, authentication, queues, events, jobs, and performance tuning.'
+        title: 'React / Next.js Development',
+        desc: 'Building scalable, responsive web applications using React and Next.js. Skilled in creating modern SPAs and SSR/SSG apps with hooks, routing, state management, and UI libraries.'
     },
     {
         id: 1,
-        title: 'React / Next.js',
-        desc: 'Modern SPAs and SSR/SSG apps with React and Next.js, hooks, routing, state management, and UI libraries.'
+        title: 'Frontend Development',
+        desc: 'Expert in HTML, CSS, JavaScript, and modern frontend frameworks. Creating responsive UI/UX designs with Bootstrap, TailwindCSS, and SASS.'
     },
     {
         id: 2,
-        title: 'Node.js / Express',
-        desc: 'Robust Node.js services and APIs using Express, middleware, validation, logging, and production readiness.'
+        title: 'API Integration',
+        desc: 'Integrating REST and GraphQL APIs into client projects. Building seamless connections between frontend applications and backend services.'
     },
     {
         id: 3,
-        title: 'WordPress',
-        desc: 'Custom themes and plugins, WooCommerce, and performance optimization tailored to business needs.'
+        title: 'Workflow Automation with n8n',
+        desc: 'Creating end-to-end workflows using n8n to connect internal and external systems. Automating business processes and reducing operational bottlenecks.'
     },
     {
         id: 4,
-        title: 'REST API Design',
-        desc: 'Standards-driven API design, documentation, versioning, authentication (JWT/OAuth), and integration.'
+        title: 'Business Process Automation',
+        desc: 'Automating repetitive business processes with Zapier and Airtable. Streamlining reporting, notifications, and data synchronization between apps.'
     },
     {
         id: 5,
-        title: 'Databases & Data Stores',
-        desc: 'Schema design, indexing, query tuning, migrations, and data modeling across relational and NoSQL stores including MySQL, MongoDB, Firebase, and Supabase.'
+        title: 'Data Synchronization & CRM Automation',
+        desc: 'Using Airtable for CRM automation and data synchronization. Integrating third-party services like Stripe, Google APIs, Slack, and more.'
     },
     {
         id: 6,
-        title: 'Cloud & Deployments',
-        desc: 'AWS/VPS hosting, Vercel/Netlify, Nginx, PM2, CI/CD pipelines, environment config, cPanel, FTP/FileZilla, and monitoring.'
-    },
-    {
-        id: 8,
         title: 'Version Control (Git/GitHub)',
-        desc: 'Branching strategies, pull requests, code reviews, and workflows that keep teams shipping reliably.'
+        desc: 'Proficient in Git and GitHub for version control, branching strategies, pull requests, code reviews, and collaborative workflows.'
     },
     {
-        id: 9,
-        title: 'Open Source Contributor',
-        desc: "Weekend contributor to OSS—learning from community best practices and giving back with meaningful PRs."
-    },
-    {
-        id: 11,
-        title: 'Automation & Integrations',
-        desc: 'Workflow automation with n8n/Zapier; CRM & data automation using Airtable/HubSpot; integrations with Stripe, Twilio, Zoho, Brevo, Google APIs.'
+        id: 7,
+        title: 'Responsive UI/UX Design',
+        desc: 'Designing and implementing responsive, user-friendly interfaces that provide exceptional user experiences across all devices.'
     },
 ]
 

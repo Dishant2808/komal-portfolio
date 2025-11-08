@@ -14,7 +14,7 @@ const Banner = () => {
                             </div>
                             <div className="">
                                 <div className=" py-4 font-cascadia-normal text-Snow pb-4 text-xs h-20 lg:h-auto">
-                                    <span>{"<"}<span className="text-Green sm:text-base xl:text-lg font-bold">div</span>
+                                    <span>{"<"}<span className="text-Teal sm:text-base xl:text-lg font-bold">div</span>
                                         {">"} <span className="text-Snow sm:text-xl xl:text-2xl font-bold"> I am a  <span className="inline-block">
                                             <Typewriter
                                                 options={{
@@ -27,7 +27,7 @@ const Banner = () => {
                                                 }}
                                             />
                                         </span>
-                                        </span> {"</"}<span className="text-Green sm:text-base xl:text-lg font-bold">div</span>{">"} </span>
+                                        </span> {"</"}<span className="text-Teal sm:text-base xl:text-lg font-bold">div</span>{">"} </span>
                                 </div>
                             </div>
                             <Link to='intro' spy={true} smooth={true} duration={500} offset={-50} className="button">Explore</Link>
@@ -42,27 +42,27 @@ const Banner = () => {
                 <div className="grid grid-cols-2 gap-4 md:gap-0 md:flex items-center justify-between w-full px-4 xl:px-8 2xl:px-16">
 
                     <div className="flex items-center gap-x-1">
-                        <span className='text-base md:text-lg text-Green font-bold'>10+</span>
+                        <span className='text-base md:text-lg text-Teal font-bold'>10+</span>
                         <span className='text-xs text-Snow'>Laravel Projects</span>
                     </div>
 
                     <div className="flex items-center gap-x-1">
-                        <span className='text-base md:text-lg text-Green font-bold'>8+</span>
+                        <span className='text-base md:text-lg text-Teal font-bold'>8+</span>
                         <span className='text-xs text-Snow'>Wordpress Projects</span>
                     </div>
 
                     <div className="flex items-center gap-x-1">
-                        <span className='text-base md:text-lg text-Green font-bold'>2+</span>
+                        <span className='text-base md:text-lg text-Teal font-bold'>2+</span>
                         <span className='text-xs text-Snow'>Next JS Projects</span>
                     </div>
 
                     <div className="flex items-center gap-x-1">
-                        <span className='text-base md:text-lg text-Green font-bold'>2+</span>
+                        <span className='text-base md:text-lg text-Teal font-bold'>2+</span>
                         <span className='text-xs text-Snow'>Node JS Projects</span>
                     </div>
 
                     {/* <div className="flex items-center gap-x-1">
-                        <span className='text-base md:text-lg text-Green font-bold'>10+</span>
+                        <span className='text-base md:text-lg text-Teal font-bold'>10+</span>
                         <span className='text-xs text-Snow'>Opensource Projects</span>
                     </div> */}
 

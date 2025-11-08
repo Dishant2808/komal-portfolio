@@ -1,61 +1,61 @@
 import Link from "next/link";
 import BannerLayout from "../components/Common/BannerLayout";
 import Footer from "../components/Footer";
+import { FaCode, FaPalette, FaCogs, FaTools, FaStar } from 'react-icons/fa';
 
 export default function About() {
     const skills = [
-        { name: "React", level: 95, color: "from-ElectricBlue to-Green" },
-        { name: "Next.js", level: 90, color: "from-Green to-NeonPurple" },
-        { name: "Node.js", level: 85, color: "from-NeonPurple to-ElectricBlue" },
-        { name: "PHP/Laravel", level: 88, color: "from-ElectricBlue to-Green" },
-        { name: "TypeScript", level: 82, color: "from-Green to-NeonPurple" },
-        { name: "TailwindCSS", level: 92, color: "from-NeonPurple to-ElectricBlue" }
+        { name: "React", level: 95, color: "from-Teal to-Emerald" },
+        { name: "Next.js", level: 90, color: "from-Emerald to-Teal" },
+        { name: "JavaScript", level: 92, color: "from-Teal to-Cyan" },
+        { name: "HTML/CSS", level: 95, color: "from-Teal to-Emerald" },
+        { name: "TailwindCSS", level: 90, color: "from-Emerald to-Teal" },
+        { name: "Automation (n8n/Zapier)", level: 85, color: "from-Teal to-Cyan" }
     ];
 
     const techStack = [
-        { name: "Frontend", techs: ["React", "Next.js", "TypeScript", "TailwindCSS"], icon: "🎨" },
-        { name: "Backend", techs: ["Node.js", "PHP", "Laravel", "Express"], icon: "⚙️" },
-        { name: "Database", techs: ["MySQL", "MongoDB", "Firebase"], icon: "🗄️" },
-        { name: "Tools", techs: ["Git", "Docker", "AWS", "Vercel"], icon: "🛠️" }
+        { name: "Frontend", techs: ["React", "Next.js", "JavaScript", "HTML", "CSS"], icon: FaCode },
+        { name: "Design", techs: ["Bootstrap", "TailwindCSS", "SASS"], icon: FaPalette },
+        { name: "Automation", techs: ["n8n", "Zapier", "Airtable"], icon: FaCogs },
+        { name: "Tools", techs: ["Git", "GitHub", "CLI"], icon: FaTools }
     ];
 
     return (
         <BannerLayout>
-            <div className="px-2 sm:px-6 pt-6 pb-6 lg:pb-10">
+            <div className="px-2 sm:px-6 py-6 lg:py-10">
                 {/* Hero Section */}
                 <div className="relative overflow-hidden mb-8 md:mb-12">
-                    <div className="absolute inset-0 bg-gradient-to-br from-Green/5 via-ElectricBlue/5 to-NeonPurple/5 rounded-3xl"></div>
+                    <div className="absolute inset-0 bg-gradient-to-br from-Teal/5 via-Emerald/5 to-Teal/5 rounded-3xl"></div>
                     <div className="relative card_stylings p-8 md:p-12">
                         <div className="flex flex-col lg:flex-row items-center gap-8">
                             {/* Profile Image */}
                             <div className="relative group">
-                                <div className="absolute inset-0 bg-gradient-to-br from-Green via-ElectricBlue to-NeonPurple rounded-3xl blur-lg opacity-30 group-hover:opacity-50 transition-opacity duration-500"></div>
+                                <div className="absolute inset-0 bg-gradient-to-br from-Teal via-Emerald to-Teal rounded-3xl blur-lg opacity-30 group-hover:opacity-50 transition-opacity duration-500"></div>
                                 <div className="relative w-40 h-40 rounded-3xl overflow-hidden border-4 border-white shadow-2xl">
-                                    <img src="/images/profile.jpg" alt="Dishant Thakur" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+                                    <img src="/images/profile.jpg" alt="Komal Sharma" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
                                 </div>
-                                <div className="absolute -bottom-2 -right-2 w-12 h-12 bg-gradient-to-br from-Green to-ElectricBlue rounded-full flex items-center justify-center shadow-lg">
-                                    <span className="text-white text-xl">👨‍💻</span>
+                                <div className="absolute -bottom-2 -right-2 w-12 h-12 bg-gradient-to-br from-Teal to-Emerald rounded-full flex items-center justify-center shadow-lg">
+                                    <FaStar className="text-white text-xl" />
                                 </div>
                             </div>
 
                             {/* Profile Info */}
                             <div className="flex-1 text-center lg:text-left">
                                 <div className="flex items-center justify-center lg:justify-start gap-3 mb-4">
-                                    <span className="pill">Full‑Stack Developer</span>
+                                    <span className="pill">Front-End Developer</span>
                                     <div className="flex items-center gap-1">
-                                        <div className="w-2 h-2 bg-Green rounded-full animate-pulse"></div>
+                                        <div className="w-2 h-2 bg-Teal rounded-full animate-pulse"></div>
                                         <span className="text-xs text-LightGray">Available for work</span>
                                     </div>
                                 </div>
                                 
                                 <h1 className="text-Snow text-4xl md:text-5xl font-bold font-circular-bold mb-4">
-                                    Dishant Thakur
+                                    Komal Sharma
                                 </h1>
                                 
                                 <p className="text-LightGray text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-6 font-circular-normal">
-                                    I craft exceptional digital experiences through clean, performant web applications. 
-                                    With a passion for developer experience and user-centric design, I transform ideas into 
-                                    scalable, maintainable solutions.
+                                    Experienced Web Developer with a strong background in automation workflows, process optimization, and client-focused solutions. 
+                                    Skilled in building modern, scalable applications using React, Next.js, and automation tools to streamline development and business operations.
                                 </p>
 
                                 <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
@@ -77,15 +77,15 @@ export default function About() {
                             {/* Stats */}
                             <div className="grid grid-cols-1 gap-4 w-full lg:w-auto">
                                 <div className="stat group hover:shadow-lg transition-all duration-300">
-                                    <div className="text-3xl font-bold text-Green mb-1">4</div>
+                                    <div className="text-3xl font-bold text-Teal mb-1">3+</div>
                                     <div className="text-SilverGray text-sm font-medium">Years Experience</div>
                                 </div>
                                 <div className="stat group hover:shadow-lg transition-all duration-300">
-                                    <div className="text-3xl font-bold text-ElectricBlue mb-1">20+</div>
+                                    <div className="text-3xl font-bold text-Emerald mb-1">15+</div>
                                     <div className="text-SilverGray text-sm font-medium">Projects Delivered</div>
                                 </div>
                                 <div className="stat group hover:shadow-lg transition-all duration-300">
-                                    <div className="text-3xl font-bold text-NeonPurple mb-1">5+</div>
+                                    <div className="text-3xl font-bold text-Teal mb-1">10+</div>
                                     <div className="text-SilverGray text-sm font-medium">Technologies</div>
                                 </div>
                             </div>
@@ -97,7 +97,7 @@ export default function About() {
                 <div className="mb-8 md:mb-12">
                     <div className="text-center mb-8">
                         <h2 className="text-Snow text-3xl md:text-4xl font-bold font-circular-bold mb-4">Technical Expertise</h2>
-                        <div className="w-24 h-1 bg-gradient-to-r from-Green to-ElectricBlue rounded-full mx-auto"></div>
+                        <div className="w-24 h-1 bg-gradient-to-r from-Teal to-Emerald rounded-full mx-auto"></div>
                     </div>
                     
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -122,25 +122,33 @@ export default function About() {
                 <div className="mb-8 md:mb-12">
                     <div className="text-center mb-8">
                         <h2 className="text-Snow text-3xl md:text-4xl font-bold font-circular-bold mb-4">Tech Stack</h2>
-                        <div className="w-24 h-1 bg-gradient-to-r from-NeonPurple to-Green rounded-full mx-auto"></div>
+                        <div className="w-24 h-1 bg-gradient-to-r from-Teal to-Teal rounded-full mx-auto"></div>
                     </div>
                     
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                        {techStack.map((stack, index) => (
-                            <div key={index} className="card_stylings p-6 group hover:shadow-lg transition-all duration-300 hover:scale-105">
-                                <div className="text-center">
-                                    <div className="text-4xl mb-4">{stack.icon}</div>
-                                    <h3 className="text-Snow text-lg font-bold mb-3">{stack.name}</h3>
-                                    <div className="space-y-2">
-                                        {stack.techs.map((tech, techIndex) => (
-                                            <div key={techIndex} className="text-SilverGray text-sm bg-MidNightBlack px-3 py-1 rounded-full">
-                                                {tech}
+                        {techStack.map((stack, index) => {
+                            const IconComponent = stack.icon;
+                            if (!IconComponent) return null;
+                            return (
+                                <div key={index} className="card_stylings p-6 group hover:shadow-lg transition-all duration-300 hover:scale-105">
+                                    <div className="text-center">
+                                        <div className="flex justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                                            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-Teal/10 to-Emerald/10 flex items-center justify-center border-2 border-Teal/20 group-hover:border-Teal/40 transition-all duration-300">
+                                                {IconComponent && <IconComponent className="text-2xl text-Teal group-hover:text-Emerald transition-colors duration-300" />}
                                             </div>
-                                        ))}
+                                        </div>
+                                        <h3 className="text-Snow text-lg font-bold mb-3">{stack.name}</h3>
+                                        <div className="space-y-2">
+                                            {stack.techs.map((tech, techIndex) => (
+                                                <div key={techIndex} className="text-SilverGray text-sm bg-MidNightBlack px-3 py-1 rounded-full">
+                                                    {tech}
+                                                </div>
+                                            ))}
+                                        </div>
                                     </div>
                                 </div>
-                            </div>
-                        ))}
+                            );
+                        })}
                     </div>
                 </div>
 
@@ -148,7 +156,7 @@ export default function About() {
                 <div className="grid md:grid-cols-2 gap-6 md:gap-8 mb-8 md:mb-12">
                     <div className="card_stylings p-8 group hover:shadow-lg transition-all duration-300">
                         <div className="flex items-center gap-3 mb-6">
-                            <div className="w-10 h-10 bg-gradient-to-br from-Green to-ElectricBlue rounded-lg flex items-center justify-center">
+                            <div className="w-10 h-10 bg-gradient-to-br from-Teal to-Emerald rounded-lg flex items-center justify-center">
                                 <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                                 </svg>
@@ -156,15 +164,16 @@ export default function About() {
                             <h2 className="text-Snow text-2xl font-bold font-circular-bold">What I Do</h2>
                         </div>
                         <p className="text-SilverGray leading-relaxed font-circular-normal">
-                            I specialize in creating full-stack web applications that are both beautiful and functional. 
-                            From concept to deployment, I focus on clean architecture, optimal performance, and exceptional 
-                            user experiences that drive business results.
+                            I specialize in creating modern, responsive web applications using React and Next.js. 
+                            I also design and implement automation workflows using n8n, Zapier, and Airtable to streamline 
+                            business processes and reduce manual effort. From concept to deployment, I focus on clean code, 
+                            optimal performance, and exceptional user experiences.
                         </p>
                     </div>
 
                     <div className="card_stylings p-8 group hover:shadow-lg transition-all duration-300">
                         <div className="flex items-center gap-3 mb-6">
-                            <div className="w-10 h-10 bg-gradient-to-br from-NeonPurple to-Green rounded-lg flex items-center justify-center">
+                            <div className="w-10 h-10 bg-gradient-to-br from-Teal to-Teal rounded-lg flex items-center justify-center">
                                 <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                                 </svg>
@@ -172,9 +181,9 @@ export default function About() {
                             <h2 className="text-Snow text-2xl font-bold font-circular-bold">My Approach</h2>
                         </div>
                         <p className="text-SilverGray leading-relaxed font-circular-normal">
-                            I believe in writing code that tells a story. Clean, readable, and maintainable code is my priority. 
-                            I follow best practices, embrace modern development workflows, and always consider the long-term 
-                            scalability of every solution I build.
+                            I believe in writing clean, readable, and maintainable code. I follow best practices, embrace modern 
+                            development workflows, and always consider the long-term scalability of every solution I build. 
+                            I'm passionate about automation and finding ways to make processes more efficient through technology.
                         </p>
                     </div>
                 </div>
